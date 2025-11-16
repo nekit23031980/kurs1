@@ -1,0 +1,17 @@
+com\agency\dal\entities\MaterialType.class
+com\agency\dal\repositories\IPrintingMaterialRepository.class
+com\agency\dal\uow\UnitOfWork.class
+com\agency\dal\repositories\IServiceRepository.class
+com\agency\dal\entities\Service.class
+com\agency\dal\uow\IUnitOfWork.class
+com\agency\dal\entities\Order.class
+com\agency\dal\repositories\IRepository.class
+com\agency\dal\repositories\IServiceTypeRepository.class
+com\agency\dal\repositories\IUserRepository.class
+com\agency\dal\entities\OrderService.class
+com\agency\dal\entities\OrderStatus.class
+com\agency\dal\entities\ServiceType.class
+com\agency\dal\entities\UserRole.class
+com\agency\dal\entities\PrintingMaterial.class
+com\agency\dal\entities\User.class
+com\agency\dal\repositories\IOrderRepository.class

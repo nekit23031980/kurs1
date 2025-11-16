@@ -1,0 +1,17 @@
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IPrintingMaterialRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IServiceRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\UserRole.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\OrderStatus.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\uow\UnitOfWork.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\PrintingMaterial.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\ServiceType.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IOrderRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\Order.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\OrderService.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\User.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\MaterialType.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IServiceTypeRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IUserRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\entities\Service.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\repositories\IRepository.java
+C:\JAVA123\KURS2\ad-agency-dal\src\main\java\com\agency\dal\uow\IUnitOfWork.java
